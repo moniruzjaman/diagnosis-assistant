@@ -15,10 +15,9 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-// GitHub Pages project site prefix — mirrors next.config.ts so every
-// metadata URL (icons, OG image, canonical) resolves on the deployed site.
+// Vercel production fallback is the canonical public origin for metadata.
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
-const SITE_URL = "https://moniruzjaman.github.io";
+const SITE_URL = "https://diagnosis-assistant-eosin.vercel.app";
 
 const OG_TITLE = "CABI ফসল রোগ নিরূপক ও সহকারী";
 const OG_DESCRIPTION =
